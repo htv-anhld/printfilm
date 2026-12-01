@@ -59,7 +59,7 @@ export function TeamBudgetModal({ teamId, memberId, name, limit, onClose, onSave
       </>}
     >
       <form id={formId} noValidate onSubmit={(event) => { event.preventDefault(); void save(); }} className="space-y-5">
-        <div className="admin-form-summary rounded-xl border border-[var(--admin-border)] bg-[#f7f9f4] px-4 py-3">
+        <div className="admin-form-summary rounded-xl border border-[var(--admin-border)] bg-[#f6f4f9] px-4 py-3">
           <div className="text-xs text-[var(--admin-muted)]">当前每月消费上限</div>
           <div className="mt-1.5 text-xl font-semibold tabular-nums text-[var(--admin-text)]">{limit === null ? "不限额" : `${points(limit)}`}</div>
         </div>
@@ -79,7 +79,7 @@ export function TeamBudgetModal({ teamId, memberId, name, limit, onClose, onSave
         <AdminField label="每月消费上限（积分）" required={!unlimited} hint={unlimited ? "已选择不限额，无需填写金额。" : "可设置 0–100,000,000 积分，仅支持整数；0 积分表示停止新消费。"} error={visibleAmountError}>
           <Input value={amount} inputMode="numeric" placeholder={unlimited ? "不限额，无需填写" : "例如 100000"} disabled={unlimited || busy} onBlur={() => setAmountTouched(true)} onChange={(event) => { setAmount(event.target.value); setError(""); }} />
         </AdminField>
-        <div className="admin-form-notice flex items-start gap-2.5 rounded-xl border border-[var(--admin-border)] bg-[#f8f9f5] p-4 text-xs leading-7 text-[var(--admin-muted)]">
+        <div className="admin-form-notice flex items-start gap-2.5 rounded-xl border border-[var(--admin-border)] bg-[#f7f5f9] p-4 text-xs leading-7 text-[var(--admin-muted)]">
           <Info className="mt-1 h-4 w-4 shrink-0" aria-hidden="true" />
           <div>
             <p>按上海时区自然月统计，已消费积分与在途预留积分均占用额度。</p>

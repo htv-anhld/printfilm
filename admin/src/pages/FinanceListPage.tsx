@@ -139,7 +139,7 @@ export function FinanceListPage() {
                     </TableRow>
                   ))}
                   {totals ? (
-                    <TableRow className="bg-[rgba(15,45,32,0.04)] font-medium">
+                    <TableRow className="bg-[rgba(27,13,47,0.04)] font-medium">
                       <TableCell>{t("common.total")}</TableCell>
                       <TableCell>{money(totals.charge_fen)}</TableCell>
                       <TableCell>{money(totals.cost_fen)}</TableCell>
