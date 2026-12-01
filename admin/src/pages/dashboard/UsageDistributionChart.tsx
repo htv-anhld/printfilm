@@ -18,10 +18,10 @@ import { money } from "@/lib/money";
 const CHART_COLORS = [
   "var(--admin-forest)",
   "var(--admin-accent)",
-  "#5a9e86",
-  "#7ab89f",
-  "#9fd0b8",
-  "#c2e2d4",
+  "#e23d9b",
+  "#ff8a1a",
+  "#c026ff",
+  "#b9a3f0",
 ];
 
 type UsageDistributionChartProps = {

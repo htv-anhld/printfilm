@@ -23,7 +23,7 @@ export function TableRow({ className, ...props }: React.ComponentProps<"tr">) {
   return (
     <tr
       className={cn(
-        "border-b border-[var(--admin-border)] transition-colors hover:bg-[#f8faf6] data-[state=selected]:bg-[var(--admin-accent-soft)]",
+        "border-b border-[var(--admin-border)] transition-colors hover:bg-[#f8f6fa] data-[state=selected]:bg-[var(--admin-accent-soft)]",
         className,
       )}
       {...props}

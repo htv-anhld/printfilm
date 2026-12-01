@@ -15,12 +15,12 @@
   background: #fff;
   color: var(--admin-text);
   font-size: 13px;
-  box-shadow: 0 1px 2px rgb(25 34 30 / 2%);
+  box-shadow: 0 1px 2px rgb(29 25 34 / 2%);
   transition: border-color 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
 }
 
 .admin-control.admin-ui-input:hover:not(:disabled):not(:focus) {
-  border-color: #bbc8b9;
+  border-color: #bfb9c8;
 }
 
 .admin-control.admin-ui-input:focus {
@@ -63,7 +63,7 @@
   max-height: min(90dvh, calc(100dvh - 32px));
   border: 1px solid var(--admin-border) !important;
   border-radius: 18px;
-  box-shadow: 0 32px 100px rgb(18 33 24 / 22%), 0 2px 8px rgb(18 33 24 / 6%) !important;
+  box-shadow: 0 32px 100px rgb(24 17 34 / 22%), 0 2px 8px rgb(24 17 34 / 6%) !important;
 }
 
 .admin-ui-modal .admin-modal-header {
@@ -140,9 +140,9 @@
 
 .admin-data-table.admin-ui-table {
   border-radius: 14px;
-  box-shadow: 0 2px 5px rgb(25 34 30 / 2%);
+  box-shadow: 0 2px 5px rgb(29 25 34 / 2%);
   scrollbar-width: thin;
-  scrollbar-color: #cdd6c8 transparent;
+  scrollbar-color: #cec8d6 transparent;
 }
 
 .admin-ui-table thead th {
@@ -174,7 +174,7 @@
   border: 1px solid var(--admin-border);
   border-radius: 14px;
   background: #fff;
-  box-shadow: 0 2px 4px rgb(25 34 30 / 2%);
+  box-shadow: 0 2px 4px rgb(29 25 34 / 2%);
 }
 
 .admin-ui-list-stats .admin-list-stat-card::after {
@@ -217,7 +217,7 @@
   overflow: hidden;
   border: 1px solid var(--admin-border);
   border-radius: 14px;
-  box-shadow: 0 2px 5px rgb(25 34 30 / 2%);
+  box-shadow: 0 2px 5px rgb(29 25 34 / 2%);
 }
 
 .admin-ui-section .admin-section-header {
@@ -248,7 +248,7 @@
   border: 1px solid var(--admin-border);
   border-radius: 14px;
   background: #fff;
-  box-shadow: 0 2px 4px rgb(25 34 30 / 2%);
+  box-shadow: 0 2px 4px rgb(29 25 34 / 2%);
 }
 
 .admin-stat-card.admin-ui-stat-card::before {
@@ -360,7 +360,7 @@
   border: 1px solid var(--admin-border);
   border-radius: 14px;
   background: #fff;
-  box-shadow: 0 2px 4px rgb(25 34 30 / 2%);
+  box-shadow: 0 2px 4px rgb(29 25 34 / 2%);
   font-size: 12px;
 }
 
@@ -398,7 +398,7 @@
   border-color: var(--admin-forest);
   background: var(--admin-forest);
   color: #fff;
-  box-shadow: 0 2px 4px rgb(25 34 30 / 8%);
+  box-shadow: 0 2px 4px rgb(29 25 34 / 8%);
 }
 
 .admin-ui-pagination-pages .admin-page-btn:focus-visible {

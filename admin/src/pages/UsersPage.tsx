@@ -302,7 +302,7 @@ export function UsersPage() {
         }
       >
         <form id={editFormId} noValidate onSubmit={(event) => { event.preventDefault(); void saveEdit(); }} className="space-y-6">
-          <div className="admin-form-summary grid gap-4 rounded-xl border border-[var(--admin-border)] bg-[var(--admin-surface-soft,#f7f9f4)] p-4 sm:grid-cols-2">
+          <div className="admin-form-summary grid gap-4 rounded-xl border border-[var(--admin-border)] bg-[var(--admin-surface-soft,#f6f4f9)] p-4 sm:grid-cols-2">
             <div className="admin-form-summary-item">
               <div className="text-xs text-[var(--admin-muted)]">{t("users.edit.currentBalance")}</div>
               <div className="mt-1.5 text-2xl font-semibold tabular-nums text-[var(--admin-text)]">{money(editing?.balance_fen ?? 0)}</div>

@@ -250,7 +250,7 @@ export function TaskDetailDialog({ taskId, open, onOpenChange, onCancelled }: Ta
     >
       {loading && !task ? (
         <div className="task-detail-loading">
-          <Loader2 className="h-6 w-6 animate-spin text-[#407723]" />
+          <Loader2 className="h-6 w-6 animate-spin text-[#451d7d]" />
           <span>{t("tasks.detail.loading")}</span>
         </div>
       ) : task ? (

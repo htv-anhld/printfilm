@@ -11,10 +11,10 @@ export function Badge({
 }) {
   const variants = {
     default: "border-transparent bg-[var(--admin-text)] text-white",
-    secondary: "border-[#e4e8e0] bg-[#f3f5f0] text-[#626e63]",
+    secondary: "border-[#e3e0e8] bg-[#f2f0f5] text-[#67626e]",
     outline: "border-[var(--admin-border)] bg-white text-[var(--admin-muted)]",
     destructive: "border-[#f0d9d5] bg-[#fcf0ee] text-[#aa3d37]",
-    success: "border-[#d5e6d1] bg-[var(--admin-accent-soft)] text-[var(--admin-forest)]",
+    success: "border-[#d9cfe8] bg-[var(--admin-accent-soft)] text-[var(--admin-forest)]",
     warning: "border-[#eddfc4] bg-[#fcf6e9] text-[#8e621d]",
     info: "border-[#d8e3e8] bg-[#eff5f7] text-[#456578]",
   };

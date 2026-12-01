@@ -10,15 +10,15 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default:
-          "border border-transparent bg-[var(--admin-forest)] text-white shadow-[0_2px_3px_rgba(25,34,30,0.08)] hover:bg-[var(--admin-forest-deep)]",
+          "border border-transparent bg-[var(--admin-forest)] text-white shadow-[0_2px_3px_rgba(29,25,34,0.08)] hover:bg-[var(--admin-forest-deep)]",
         secondary:
-          "border border-[var(--admin-border)] bg-white text-[var(--admin-text)] shadow-[0_1px_2px_rgba(25,34,30,0.03)] hover:border-[#b9c7bc] hover:bg-[#f8faf6]",
+          "border border-[var(--admin-border)] bg-white text-[var(--admin-text)] shadow-[0_1px_2px_rgba(29,25,34,0.03)] hover:border-[#bfb9c7] hover:bg-[#f8f6fa]",
         outline:
-          "border border-[var(--admin-border)] bg-white text-[var(--admin-text)] hover:border-[#b9c7bc] hover:bg-[#f8faf6] hover:text-[var(--admin-forest)]",
+          "border border-[var(--admin-border)] bg-white text-[var(--admin-text)] hover:border-[#bfb9c7] hover:bg-[#f8f6fa] hover:text-[var(--admin-forest)]",
         ghost: "text-[var(--admin-muted)] hover:bg-[var(--admin-accent-soft)] hover:text-[var(--admin-forest)]",
         destructive:
           "border border-transparent bg-[#bd3f3a] text-white shadow-sm hover:bg-[#a73430] focus-visible:ring-[#bd3f3a]/20",
-        soft: "border border-transparent bg-[var(--admin-accent-soft)] text-[var(--admin-forest)] hover:bg-[#dfebd8]",
+        soft: "border border-transparent bg-[var(--admin-accent-soft)] text-[var(--admin-forest)] hover:bg-[#e0d7ec]",
       },
       size: {
         default: "h-10 px-4",

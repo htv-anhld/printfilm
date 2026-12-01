@@ -74,7 +74,7 @@ export function RoutingChannelTabs({
               <span className="truncate font-medium">{ch.name || ch.id}</span>
               <span className="truncate font-mono text-xs text-[#6f687a]">{ch.id}</span>
               {ch.id === primaryId ? (
-                <em className="rounded bg-[#f0f9eb] px-1.5 text-xs not-italic text-[#407723]">
+                <em className="rounded bg-[#f1eafa] px-1.5 text-xs not-italic text-[#451d7d]">
                   {t("settings.routing.channel.primary")}
                 </em>
               ) : null}
